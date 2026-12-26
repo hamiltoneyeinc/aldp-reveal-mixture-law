@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+type: software
+title: "The Reveal-Mixture Law for Posterior Collision Information under Approximate Local Differential Privacy"
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    email: christopherhamiltonresearch@gmail.com
+    orcid: "https://orcid.org/0009-0007-5367-8615"
+    affiliation: "Independent Researcher"
+date-released: 2026-12-25
+doi: "10.5281/zenodo.25645466"
+repository-code: "https://github.com/hamiltoneyeinc/aldp-reveal-mixture-law"
+url: "https://doi.org/10.5281/zenodo.25645466"
+license: MIT
