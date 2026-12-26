@@ -1,0 +1,135 @@
+{
+  "dual_exact_rational": {
+    "breakdown": {
+      "attain_verified": 144,
+      "phase_verified": 240,
+      "pointwise_verified": 1080,
+      "zerodiag_verified": 48
+    },
+    "c99_verifier_file": "verification/tier_x_verifier2_aldp.c",
+    "c99_verifier_sha256": "8a5871cf9ff77241e3c26a36ba22355673394a9c1d2f02dc8d079199b3874bdb",
+    "certificates_file": "verification/aldp_exact_certificates.dat",
+    "certificates_sha256": "de450d6dd7815b1f9e40014e47a23f136eecf7c2ec085ff64b59e8c9b9aa42b2",
+    "failures": 0,
+    "total_records": 1512
+  },
+  "dual_smt_qf_nra": {
+    "all_verified_unsat": true,
+    "count": 6,
+    "cvc5_version": "1.4.2-modified",
+    "queries": {
+      "s1_coeff_dominance_universal": {
+        "artifact_sha256": "d8adde6c106f690ccb1e9b5f058aeac17cbfab49d4ef6fe78eadbe2fb62220f4",
+        "cvc5": "unsat",
+        "file": "verification/smt_formulas/s1_coeff_dominance_universal.smt2",
+        "z3": "unsat"
+      },
+      "s2_continuous_envelope_universal": {
+        "artifact_sha256": "6db10c60f18be6ce14e54c8052f422507455b79e275d4cd45448db9f696cb5b7",
+        "cvc5": "unsat",
+        "file": "verification/smt_formulas/s2_continuous_envelope_universal.smt2",
+        "z3": "unsat"
+      },
+      "s3_non_decomposability_k3": {
+        "artifact_sha256": "f791440a2112c3744f034664fbdd4d38336bef2521ced613e2e0592b35ab0b1c",
+        "cvc5": "unsat",
+        "file": "verification/smt_formulas/s3_non_decomposability_k3.smt2",
+        "z3": "unsat"
+      },
+      "s4_phase_transition_monotone": {
+        "artifact_sha256": "e8062779c4b4bf7d4e69e97d7e38900e1799271ef833e4083f32088a91b61143",
+        "cvc5": "unsat",
+        "file": "verification/smt_formulas/s4_phase_transition_monotone.smt2",
+        "z3": "unsat"
+      },
+      "s5_non_decomposability_k4": {
+        "artifact_sha256": "f1910e76cd17e972bb313ec6b97c0e672ec86309e19796054526f3bf9e7aba28",
+        "cvc5": "unsat",
+        "file": "verification/smt_formulas/s5_non_decomposability_k4.smt2",
+        "z3": "unsat"
+      },
+      "s6_weight_and_lambda_cap": {
+        "artifact_sha256": "b514c3e30a069b806b345a2c5df2edc0335b30f0f6d1388a04288af4c502fa9a",
+        "cvc5": "unsat",
+        "file": "verification/smt_formulas/s6_weight_and_lambda_cap.smt2",
+        "z3": "unsat"
+      }
+    },
+    "z3_version": "Z3 version 5.4.1 - 64 bit"
+  },
+  "explicit_lean_scope_boundary": {
+    "derived_in_manuscript_text": [
+      "Standard uniform-prior information-measure identifications I_{chi^2}(X;Y) = k Phi(W) - 1, MMSE_{L^2}(X|Y) = 1 - Phi(W), and H_2^{(avg)}(X|Y) = -ln Phi(W)",
+      "Global unimodality square-root GRR threshold R >= sqrt((k-1)(k-2)/2) from the adjacent transition criterion"
+    ],
+    "proved_in_lean4": [
+      "Pointwise posterior defect inequality (Theorem 1)",
+      "Reveal-mixture channel frontier, positivity floor, and rescaled Pearson chi-squared, Bayes L2 MMSE, and negative log-collision bounds (Theorem 2)",
+      "Linear-alphabet 2k-output cyclic subset-reveal exact attainment (Theorem 3)",
+      "Zero-diagonal uniform channel non-decomposability separation for all k >= 3 and R >= 1 (Theorem 4)",
+      "Adjacent subset-size transition equivalence and universal continuous envelope (R+1)^2/(4kR) (Theorem 5)"
+    ]
+  },
+  "lean_kernel": {
+    "axiom_audit_clean": true,
+    "axioms_permitted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "dropped_hypothesis_lock_mutant_rejected": true,
+    "elaborated_constants": 74,
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "leanchecker_lock_rc": 0,
+    "leanchecker_rc": 0,
+    "lock_elaborated_constants": 22,
+    "lock_file": "lean/LockRevealMixtureALDP.lean",
+    "lock_lines": 119,
+    "lock_sha256": "576011d7238c05fe97b49b6b8ab1b02b51141437ef17d9dcb966f57e639a4893",
+    "public_theorem_type_locks": 13,
+    "rfl_definition_locks": 9,
+    "source_declarations": 40,
+    "source_file": "lean/RevealMixtureALDP.lean",
+    "source_lines": 608,
+    "source_sha256": "26f54ec5390411fcd883ee6a1a882347b6a6b45719383db678277dc1f8fe1b17",
+    "theorems": [
+      "RevealMixtureALDP.posteriorCollision_guarded",
+      "RevealMixtureALDP.subsetCollision_le_Ck",
+      "RevealMixtureALDP.Ck_attained",
+      "RevealMixtureALDP.pointwise_posterior_defect_bound",
+      "RevealMixtureALDP.reveal_mixture_channel_law",
+      "RevealMixtureALDP.pearson_chi2_mutual_info_bound",
+      "RevealMixtureALDP.bayes_l2_mmse_floor",
+      "RevealMixtureALDP.posterior_collision_pos",
+      "RevealMixtureALDP.renyi2_collision_entropy_floor",
+      "RevealMixtureALDP.cyclic_reveal_subset_attains_frontier",
+      "RevealMixtureALDP.zero_diagonal_non_decomposable",
+      "RevealMixtureALDP.optimal_subset_phase_transition",
+      "RevealMixtureALDP.continuous_envelope_bound"
+    ],
+    "weakened_lock_mutant_rejected": true
+  },
+  "out_of_sample_transfer_and_ablation": {
+    "adversarial_exact_fraction_posteriors": 500,
+    "adversarial_float64_posteriors": 220000,
+    "adversarial_nelder_mead_runs": 120,
+    "four_arm_benchmark_points": 40,
+    "frozen_large_k_alphabets": [
+      12,
+      16,
+      20,
+      26,
+      32,
+      50,
+      64,
+      100
+    ],
+    "frozen_large_k_channels_tested": 160,
+    "frozen_large_k_max_collision_excess": 1.6653345369377348e-16,
+    "full_law_mean_slack_pct": 0.0,
+    "full_law_violations": 0
+  },
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/hamiltoneyeinc/aldp-reveal-mixture-law",
+  "zenodo_doi": "10.5281/zenodo.25645466"
+}

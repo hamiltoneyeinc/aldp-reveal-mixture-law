@@ -1,0 +1,33 @@
+{
+  "title": "The Reveal-Mixture Law for Posterior Collision Information under Approximate Local Differential Privacy",
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-25",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher J.",
+      "affiliation": "Independent Researcher, Tampa, FL, USA",
+      "orcid": "0009-0007-5367-8615"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hamiltoneyeinc/aldp-reveal-mixture-law/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "description": "5-page manuscript and standalone pure-kernel Lean 4.33.1 formalization proving the exact sharp frontier for expected posterior collision probability under approximate (epsilon, delta)-local differential privacy across every finite alphabet size k >= 2, privacy ratio R = exp(epsilon) >= 1, and failure probability delta in [0, 1]. We prove E[sum_i Pr(X=i|Y)^2] <= (1 - delta) C_k(R) + delta, yielding sharp bounds on Pearson chi-squared mutual information, Bayesian one-hot L2 minimum mean-squared error, and averaged-collision Renyi-2 conditional entropy. Equality is attained everywhere by a 2k-output cyclic s*-subset and delta-reveal channel. For every k >= 3 and R >= 1, the zero-diagonal uniform channel satisfies (R, 1/(k-1))-LDP yet admits zero pure-R-LDP mixture component (alpha >= 1, separation ratio alpha/delta >= k - 1), showing approximate-LDP channels need not decompose into pure-LDP mixtures. We also establish the exact adjacent subset-size transition criterion R^2 s(s+1) <= (k-s)(k-s-1) and the universal continuous envelope C_k(R) <= (R+1)^2/(4kR). All core collision, attainment, separation, transition, and envelope theorems (plus nine definitional rfl locks and thirteen public theorem types) are verified unconditionally in Lean 4.33.1 (RevealMixtureALDP and LockRevealMixtureALDP, standard axioms only), with standard information-measure identifications and global unimodality threshold derived in the text, and cross-checked by dual Z3/cvc5 SMT and dual Python/GNU C99 exact rational verification across 1,512 certificates.",
+  "keywords": [
+    "local differential privacy",
+    "approximate differential privacy",
+    "information theory",
+    "collision entropy",
+    "Pearson chi-squared mutual information",
+    "Lean 4",
+    "formal verification"
+  ]
+}

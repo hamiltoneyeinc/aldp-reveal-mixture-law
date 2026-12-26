@@ -1,0 +1,6 @@
+(set-logic QF_NRA)
+(declare-const k Real) (declare-const s Real) (declare-const R Real)
+(assert (>= k 2)) (assert (>= s 1)) (assert (<= s (- k 1))) (assert (>= R 1))
+(define-fun Z () Real (+ (* s R) (- k s)))
+(assert (> (* (- k 1) (+ Z (- R 1))) (- (* Z Z) (+ (* s R R) (- k s)))))
+(check-sat)

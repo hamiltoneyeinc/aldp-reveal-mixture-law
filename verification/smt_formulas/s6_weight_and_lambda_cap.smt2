@@ -1,0 +1,11 @@
+(set-logic QF_NRA)
+(declare-const R Real) (declare-const Z Real) (declare-const A Real)
+(declare-const lam Real) (declare-const SH Real) (declare-const d_hi Real) (declare-const d_lo Real)
+(assert (>= R 1)) (assert (> Z 0)) (assert (> A 0))
+(assert (>= SH 0)) (assert (<= SH 1))
+(assert (= (* Z lam) (+ 1 (* (- R 1) SH))))
+(assert (>= d_hi 0)) (assert (<= d_hi A))
+(assert (>= d_lo 0)) (assert (<= d_lo lam))
+; Check (d_hi * d_lo) / (R * A) <= 1 / Z, cleared positive denom R * A * Z > 0:
+(assert (> (* d_hi d_lo Z) (* R A)))
+(check-sat)
